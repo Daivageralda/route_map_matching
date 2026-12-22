@@ -3,9 +3,8 @@ description: >-
   Fast, dependency-free GPS map matching: snap noisy GPS traces onto roads with a hidden Markov model. Dart port of
   the route-map-matching npm package.
 version: 1.0.0
-# TODO before publishing: point these at the public repository of this Dart port.
-# repository: https://github.com/<owner>/route_map_matching
-# issue_tracker: https://github.com/<owner>/route_map_matching/issues
+repository: https://github.com/Daivageralda/route_map_matching
+issue_tracker: https://github.com/Daivageralda/route_map_matching/issues
 topics:
   - gps
   - map-matching
